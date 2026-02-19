@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    
+    box-sizing: border-box;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: black;
+}
+.app{
+    margin:0 auto;
+    max-width: 1000px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+.header{
+    height: fit-content;
+    width:fit-content ;
+position: sticky;
+top: 0;
+z-index: 30;
+background-color: rgba(200,200,200,0.8);
+padding: 1rem 2rem;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+.logo{
+    
+    display: flex;
+    align-items: center;
+    font-weight:600;
+    font-size: 100px;
+
+
+}
+.recipe-name{
+    font-weight: 600;
+    font-size: 50px;
+}
+.card{
+
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    padding: 1rem 1rem;
+}
+.a{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.cardd{
+    width: 300px;
+display: flex;
+flex-direction: column;
+position: relative;
+border-radius: 30px;
+background-color: rgb(211, 207, 207);
+overflow: hidden;
+}
+.image{
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    /* display: flex;
+    justify-content: space-around; */
+}
+.card-content{
+    padding: 1rem 1rem;
+}
+.cuisine{
+    display: inline-block;
+}
